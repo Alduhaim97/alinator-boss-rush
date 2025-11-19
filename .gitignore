@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+win-unpacked/
+*.exe
+*.dll
+*.bin
+*.pak
+*.icns
+*.asar
+/resources/
